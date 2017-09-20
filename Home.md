@@ -2,7 +2,7 @@ Welcome to the EDU.JS wiki!
 
 Bievenidos a Edu.js wiki
 
-// Crearlo es muy facil:
+`// Crearlo es muy facil:
 var miTablero = EduInt.createBoardIn('#id_del_elemento','Nombre de mi hermoso tablero',300,300);
 
 //  Lugar donde crearemos nuestros objetos iniciales
@@ -21,3 +21,4 @@ miTablero.createAnimation(function(){
   this.posEnXDeLulu = this.posEnXDeLulu + 1;
   //  Iniciamos la animación(jeje las 25 veces cada segundo)
 }).startAnimation();
+`
